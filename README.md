@@ -5,9 +5,6 @@ GEP1316 Kodlama Okuryazarligi - Odev 4 icin hazirlanan Python mini uygulamasi.
 ## Dosyalar
 
 - `kayit_defteri.py`: Ana uygulama. Kayitlari sozluklerden olusan bir listede tutar.
-- `kayit_defteri_listeler.py`: Veri yapisi karsilastirmasi icin hazirlanan, sozluk kullanmayan alternatif uygulama.
-- `GEP1316_Odev4_Huseyin_Can_Sevinc.pdf`: Odev raporu ve ana uygulama kodu.
-- `GEP1316_Odev4_Huseyin_Can_Sevinc.docx`: Raporun duzenlenebilir Word surumu.
 
 ## Calistirma
 
